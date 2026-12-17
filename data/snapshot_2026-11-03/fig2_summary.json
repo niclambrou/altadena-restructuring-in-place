@@ -1,0 +1,11 @@
+{
+  "cutoff": "2026-11-03",
+  "accessed_label": "3 Nov 2026",
+  "destroyed_residential_lots": 5850,
+  "lots_with_application": 3663,
+  "share_no_application": 0.37,
+  "share_in_construction": 0.32,
+  "lots_sold_reassessed_7jan_31dec_2025": 423,
+  "lots_transferred_7jan_31dec_2025": 680,
+  "note": "Published values. lots_with_application is 63% of 5,850 as drawn; the curves are the figure's own series recovered from its vector file."
+}

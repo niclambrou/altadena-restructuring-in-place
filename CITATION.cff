@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it and the article it accompanies."
+title: "Data and code for 'Restructuring in place after disaster'"
+authors:
+  - family-names: Lambrou
+    given-names: Nicole
+    affiliation: "Department of Urban and Regional Planning, California State Polytechnic University, Pomona"
+    orcid: ""
+version: "1.0.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: ""
+keywords:
+  - wildfire recovery
+  - Eaton Fire
+  - Altadena
+  - rebuilding
+  - like-for-like
+  - urban form

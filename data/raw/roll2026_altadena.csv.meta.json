@@ -1,0 +1,6 @@
+{
+  "source": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Assessor%20Parcel%20Data%20Roll%202026/FeatureServer/0",
+  "where": "AIN IN (the 10369 AINs of parcels_altadena.csv)",
+  "n": 10359,
+  "accessed_utc": "2026-12-17T17:33:45+00:00"
+}

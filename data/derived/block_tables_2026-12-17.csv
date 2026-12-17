@@ -1,0 +1,36 @@
+block,lot_id,yb1,sf1,yb2,sf2,units24,units26,hox24,hox26,base_year_24,base_year_26,rec26,transferred_2025,sold_2025,damage,dins_count,standing,n_cases,first_app,main_stage,adu_planned,adu_stage,like_for_like,permitted_main_sf,permitted_adu_sf,prefire_main_sf,prefire_adu_permit,second_unit,ratio,as_of
+A,A01,1947,1991.0,,,1,1,1,1,2022,2022,2021-10-19,False,False,No Damage,1,True,0,,"standing, no case",False,,False,,,1991.0,False,True,,2026-12-17
+A,A02,1964,1258.0,,,1,1,0,0,1975,1975,2024-09-09,False,False,Destroyed (>50%),1,False,2,2025-03-27,plans in review,True,plans in review,True,1457.0,500.0,1258.0,False,False,1.556,2026-12-17
+A,A03,1964,1254.0,,,1,1,0,0,2014,2014,2023-06-23,False,False,Destroyed (>50%),1,False,2,2025-04-26,complete,True,complete,True,1453.0,490.0,1254.0,False,False,1.549,2026-12-17
+A,A04,1947,919.0,,,1,1,1,0,2000,2025,2024-10-15,False,False,Destroyed (>50%),2,False,2,2025-10-02,permit issued,False,,True,,,919.0,False,False,,2026-12-17
+A,A05,1947,1409.0,,,1,1,1,1,1975,1975,2022-09-14,False,False,Destroyed (>50%),2,False,0,,no application,False,,False,,,1409.0,False,False,,2026-12-17
+A,A06,1946,1116.0,,,1,1,1,1,2001,2001,2000-10-16,False,False,Destroyed (>50%),3,False,3,2025-08-14,in construction,True,in construction,False,1300.0,1000.0,1116.0,False,False,2.061,2026-12-17
+A,A07,1947,1537.0,,,1,1,0,0,2010,2010,2009-09-09,False,False,Destroyed (>50%),2,False,1,2026-02-18,in construction,False,,True,1736.0,,1537.0,False,False,1.129,2026-12-17
+A,A08,1924,1180.0,,,1,1,1,1,2015,2015,2018-10-05,False,False,Destroyed (>50%),2,False,2,2025-07-18,in construction,True,in construction,True,1340.0,955.0,1180.0,False,False,1.945,2026-12-17
+A,A09,1939,396.0,1916,1576.0,2,2,1,1,2000,2000,1999-09-17,False,False,Destroyed (>50%),2,False,0,,no application,False,,False,,,1972.0,False,True,,2026-12-17
+A,A10,1924,1062.0,,,1,1,0,0,2015,2015,2015-06-01,False,False,Affected (1-9%),2,True,0,,"standing, no case",False,,False,,,1062.0,True,True,,2026-12-17
+A,A11,1948,1285.0,,,1,2,1,1,2003,2024,2024-06-05,False,False,Destroyed (>50%),2,False,3,2025-04-21,in construction,True,in construction,True,1627.0,752.0,1285.0,True,True,1.851,2026-12-17
+A,A12,1947,1743.0,,,1,1,1,1,1976,1976,1982-06-18,False,False,No Damage,2,True,0,,"standing, no case",False,,False,,,1743.0,False,False,,2026-12-17
+A,A13,1942,1098.0,,,1,1,0,0,1975,1975,2022-03-29,False,False,Destroyed (>50%),2,False,3,2025-04-11,in construction,False,,True,1300.0,,1098.0,False,False,1.184,2026-12-17
+A,A14,1924,1060.0,,,1,1,0,0,2023,2023,2023-01-23,False,False,Destroyed (>50%),2,False,2,2026-01-02,in construction,True,permit issued,False,1621.0,1200.0,1060.0,False,False,2.661,2026-12-17
+A,A15,2009,2789.0,,,1,1,0,0,1999,1999,1998-12-18,False,False,Destroyed (>50%),2,False,1,2026-11-20,zoning cleared,True,zoning cleared,False,,,2789.0,False,False,,2026-12-17
+A,A16,1925,1209.0,,,1,1,1,1,2019,2019,2022-07-20,False,False,Destroyed (>50%),2,False,1,2025-09-02,zoning cleared,True,zoning cleared,False,1474.0,1084.0,1209.0,False,False,2.116,2026-12-17
+A,A17,1924,1120.0,,,1,1,1,1,2019,2019,2018-11-14,False,False,Destroyed (>50%),2,False,3,2025-08-06,in construction,True,in construction,True,1975.0,1024.0,1120.0,False,False,2.678,2026-12-17
+B,B01,1951,1376.0,,,1,1,0,0,2014,2014,2013-08-22,False,False,Destroyed (>50%),1,False,2,2025-08-11,in construction,False,,False,1704.0,,1376.0,False,False,1.238,2026-12-17
+B,B02,1947,1586.0,,,1,0,1,0,2018,2025,2025-03-17,True,True,Destroyed (>50%),2,False,1,2025-12-14,permit issued,False,,False,3075.0,,1586.0,False,False,1.939,2026-12-17
+B,B03,1947,1900.0,,,1,1,1,1,1985,1985,2025-11-06,True,False,Destroyed (>50%),1,False,0,,no application,False,,False,,,1900.0,False,False,,2026-12-17
+B,B04,1947,1616.0,,,1,1,1,1,1976,1976,2012-04-04,False,False,Destroyed (>50%),1,False,0,,no application,False,,False,,,1616.0,False,False,,2026-12-17
+B,B05,1947,846.0,,,1,1,0,0,2019,2019,2018-08-21,False,False,Destroyed (>50%),2,False,1,2026-11-24,zoning cleared,True,zoning cleared,False,,800.0,846.0,True,True,,2026-12-17
+B,B06,1947,1032.0,,,1,1,1,1,2000,2000,2005-12-16,False,False,Destroyed (>50%),1,False,1,2026-08-21,plans in review,False,,True,1135.0,,1032.0,False,False,1.1,2026-12-17
+B,B07,1948,1124.0,1947,400.0,2,2,0,0,2017,2017,2017-04-12,False,False,Destroyed (>50%),2,False,0,,no application,False,,False,,,1524.0,False,True,,2026-12-17
+B,B08,1947,1633.0,,,1,1,1,1,1987,1987,2024-08-26,False,False,Destroyed (>50%),2,False,1,2025-10-02,in construction,False,,False,2014.0,,1633.0,False,False,1.233,2026-12-17
+B,B09,1947,400.0,1947,1876.0,2,0,0,0,1975,2025,2025-06-02,True,True,Destroyed (>50%),1,False,0,,no application,False,,False,,,2276.0,False,True,,2026-12-17
+B,B10,1949,560.0,,,1,1,0,0,2010,2010,2011-05-25,False,False,Destroyed (>50%),1,False,1,2025-09-19,plans in review,False,,True,939.0,,560.0,False,False,1.677,2026-12-17
+B,B11,1924,728.0,,,1,0,1,0,2004,2025,2025-05-23,True,True,Destroyed (>50%),1,False,0,,no application,False,,False,,,728.0,False,False,,2026-12-17
+B,B12,1949,1464.0,,,1,1,0,0,2013,2013,2016-09-15,False,False,Destroyed (>50%),2,False,1,2025-10-07,in construction,False,,False,2640.0,,1464.0,False,False,1.803,2026-12-17
+B,B13,1954,2018.0,,,1,0,1,0,1997,2025,2025-06-09,True,True,Destroyed (>50%),2,False,0,,no application,False,,False,,,2018.0,False,False,,2026-12-17
+B,B14,1948,1216.0,,,1,0,1,0,1975,2026,2025-07-30,True,True,Destroyed (>50%),2,False,0,,no application,False,,False,,,1216.0,False,False,,2026-12-17
+B,B15,1920,764.0,1958,864.0,2,3,0,0,2022,2022,2024-08-26,False,False,Destroyed (>50%),2,False,0,,no application,False,,False,,,1628.0,True,True,,2026-12-17
+B,B16,1961,1335.0,,,1,1,1,1,2017,2017,2023-01-24,False,False,Destroyed (>50%),1,False,2,2025-07-01,in construction,False,,True,1558.0,,1335.0,False,False,1.167,2026-12-17
+B,B17,1945,872.0,,,1,1,1,1,1990,1990,1990-06-12,False,False,Destroyed (>50%),2,False,2,2025-12-22,in construction,True,in construction,False,1101.0,495.0,872.0,False,False,1.83,2026-12-17
+B,B18,1961,1339.0,,,1,0,1,0,2018,2026,2025-07-07,True,True,Destroyed (>50%),2,False,2,2025-10-07,in construction,True,in construction,False,3139.0,1099.0,1339.0,False,False,3.165,2026-12-17

@@ -1,0 +1,15 @@
+{
+  "cutoff": "2026-12-17",
+  "destroyed_residential_lots": 5850,
+  "lots_with_application": 3759,
+  "lots_with_dwelling_permit": 2488,
+  "lots_with_completed_dwelling": 279,
+  "lots_with_completed_main_dwelling": 244,
+  "lots_in_construction_main_dwelling_as_of_access": 1681,
+  "lots_transferred_7jan_31dec_2025": 692,
+  "lots_sold_reassessed_7jan_31dec_2025": 430,
+  "buyers_without_exemption_2026_all_transfers": 545,
+  "share_no_application": 0.3574,
+  "share_in_construction": 0.2874,
+  "accessed_label": "17 Dec 2026"
+}

@@ -1,0 +1,6 @@
+{
+  "source": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Buildings_2023_with_DINS/FeatureServer/4",
+  "where": "envelope of parcels_altadena.geojson",
+  "n": 24687,
+  "accessed_utc": "2026-12-17T17:34:00+00:00"
+}

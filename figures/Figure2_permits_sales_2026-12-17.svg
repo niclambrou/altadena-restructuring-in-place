@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="322pt" height="175.748pt" viewBox="0 0 322 175.748" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-17T09:52:35.176658</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 175.748 
+L 322 175.748 
+L 322 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 28.06 145.87 
+L 259.06 145.87 
+L 259.06 24.6 
+L 28.06 24.6 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m536a287127" d="M 0 0 
+L 0 2 
+" style="stroke: #000000; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#m536a287127" x="28.06" y="145.87" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="28.06" y="154.238164" transform="rotate(-0 28.06 154.238164)">Jan 2025</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m536a287127" x="58.190435" y="145.87" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="58.190435" y="154.238164" transform="rotate(-0 58.190435 154.238164)">Apr</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m536a287127" x="88.32087" y="145.87" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="88.32087" y="154.238164" transform="rotate(-0 88.32087 154.238164)">Jul</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m536a287127" x="118.451304" y="145.87" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="118.451304" y="154.238164" transform="rotate(-0 118.451304 154.238164)">Oct</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m536a287127" x="148.581739" y="145.87" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="148.581739" y="154.238164" transform="rotate(-0 148.581739 154.238164)">Jan 2026</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m536a287127" x="178.712174" y="145.87" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="178.712174" y="154.238164" transform="rotate(-0 178.712174 154.238164)">Apr</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m536a287127" x="208.842609" y="145.87" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="208.842609" y="154.238164" transform="rotate(-0 208.842609 154.238164)">Jul</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m536a287127" x="238.973043" y="145.87" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="238.973043" y="154.238164" transform="rotate(-0 238.973043 154.238164)">Oct</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9">
+      <path d="M 28.06 145.87 
+L 259.06 145.87 
+" clip-path="url(#pfb67c4db4f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <defs>
+       <path id="mecd0f10239" d="M 0 0 
+L -2 0 
+" style="stroke: #000000; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#mecd0f10239" x="28.06" y="145.87" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: end" x="24.06" y="148.054082" transform="rotate(-0 24.06 148.054082)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_11">
+      <path d="M 28.06 111.221429 
+L 259.06 111.221429 
+" clip-path="url(#pfb67c4db4f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mecd0f10239" x="28.06" y="111.221429" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: end" x="24.06" y="113.405511" transform="rotate(-0 24.06 113.405511)">20</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13">
+      <path d="M 28.06 76.572857 
+L 259.06 76.572857 
+" clip-path="url(#pfb67c4db4f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mecd0f10239" x="28.06" y="76.572857" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: end" x="24.06" y="78.756939" transform="rotate(-0 24.06 78.756939)">40</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_15">
+      <path d="M 28.06 41.924286 
+L 259.06 41.924286 
+" clip-path="url(#pfb67c4db4f)" style="fill: none; stroke: #e5e5e5; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mecd0f10239" x="28.06" y="41.924286" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: end" x="24.06" y="44.108368" transform="rotate(-0 24.06 44.108368)">60%</text>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 6px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: middle" x="6.788867" y="85.235" transform="rotate(-90 6.788867 85.235)">share of destroyed residential parcels</text>
+    </g>
+   </g>
+   <g id="line2d_17">
+    <path d="M 28.06 145.722744 
+L 38.103478 144.743921 
+L 48.146957 142.1678 
+L 58.190435 136.601507 
+L 68.233913 129.848501 
+L 78.277391 122.149588 
+L 88.32087 111.696114 
+L 98.364348 102.543694 
+L 108.407826 94.874233 
+L 118.451304 86.345487 
+L 128.494783 79.594213 
+L 138.538261 72.397704 
+L 148.581739 67.659512 
+L 158.625217 62.980223 
+L 168.668696 59.336925 
+L 178.712174 55.369664 
+L 188.755652 52.37776 
+L 198.79913 48.024167 
+L 208.842609 44.855555 
+L 218.886087 42.308885 
+L 228.929565 39.881752 
+L 238.973043 37.749133 
+L 249.016522 35.883307 
+L 259.06 34.639424 
+" clip-path="url(#pfb67c4db4f)" style="fill: none; stroke: #1f4e79; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 28.06 145.87 
+L 38.103478 145.87 
+L 48.146957 145.87 
+L 58.190435 145.752195 
+L 68.233913 145.45595 
+L 78.277391 144.743921 
+L 88.32087 143.619575 
+L 98.364348 141.19071 
+L 108.407826 137.992647 
+L 118.451304 133.491798 
+L 128.494783 129.997489 
+L 138.538261 126.175752 
+L 148.581739 121.141315 
+L 158.625217 115.959621 
+L 168.668696 109.326152 
+L 178.712174 103.255722 
+L 188.755652 98.131198 
+L 198.79913 92.920053 
+L 208.842609 87.501017 
+L 218.886087 83.414218 
+L 228.929565 79.829823 
+L 238.973043 76.63176 
+L 249.016522 73.937833 
+L 259.06 72.219264 
+" clip-path="url(#pfb67c4db4f)" style="fill: none; stroke: #2e6b9e; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 28.06 145.87 
+L 38.103478 145.87 
+L 48.146957 145.87 
+L 58.190435 145.87 
+L 68.233913 145.87 
+L 78.277391 145.87 
+L 88.32087 145.87 
+L 98.364348 145.87 
+L 108.407826 145.87 
+L 118.451304 145.87 
+L 128.494783 145.781646 
+L 138.538261 145.722744 
+L 148.581739 145.69156 
+L 158.625217 145.603206 
+L 168.668696 145.306961 
+L 178.712174 144.951813 
+L 188.755652 144.212066 
+L 198.79913 143.678478 
+L 208.842609 142.730839 
+L 218.886087 141.901006 
+L 228.929565 140.509866 
+L 238.973043 139.770119 
+L 249.016522 138.288893 
+L 259.06 137.608048 
+" clip-path="url(#pfb67c4db4f)" style="fill: none; stroke: #8c8c8c; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 28.06 145.662109 
+L 38.103478 145.395315 
+L 48.146957 144.033626 
+L 58.190435 142.020544 
+L 68.233913 140.835563 
+L 78.277391 139.650581 
+L 88.32087 138.614589 
+L 98.364348 137.845391 
+L 108.407826 136.689861 
+L 118.451304 135.267537 
+L 128.494783 134.409985 
+L 138.538261 133.13665 
+" clip-path="url(#pfb67c4db4f)" style="fill: none; stroke-dasharray: 3.3,1.65; stroke-dashoffset: 0; stroke: #cc4c02; stroke-width: 1.1"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 28.06 145.87 
+L 28.06 24.6 
+" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 28.06 145.87 
+L 259.06 145.87 
+" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 5.5px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #1f4e79" x="252.531739" y="36.062763" transform="rotate(-0 252.531739 36.062763)">rebuild application 64%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 5.5px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #2e6b9e" x="252.531739" y="73.642604" transform="rotate(-0 252.531739 73.642604)">permit issued 43%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 5.5px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #6e6e6e" x="252.531739" y="136.432745" transform="rotate(-0 252.531739 136.432745)">main dwelling complete 5%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 5.5px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(33.081739 36.823196)">At month 23: 36% of destroyed lots have no application;</text>
+    <text style="font-size: 5.5px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(33.081739 44.565627)">29% are in construction by the county’s flag.</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 5.5px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #cc4c02" transform="translate(33.081739 55.87991)">- - sold in year one: 7% of destroyed lots (430 of 5,850).</text>
+    <text style="font-size: 5.5px; font-family: 'Liberation Sans', 'DejaVu Sans'; fill: #cc4c02" transform="translate(33.081739 63.622342)">Another 262 recorded a transfer that was not a sale (trusts, spouses, corrections).</text>
+   </g>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 7px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start" x="23.44" y="14.9" transform="rotate(-0 23.44 14.9)">Unincorporated Altadena, 5,850 destroyed residential lots</text>
+  </g>
+  <g id="text_20">
+   <text style="font-style: italic; font-size: 5px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #555555" x="24" y="166.5" transform="rotate(-0 24 166.5)">Sources: EPIC-LA fire-recovery cases; Assessor roll 2026 (reassessed sales recorded 7 Jan–31 Dec 2025);</text>
+  </g>
+  <g id="text_21">
+   <text style="font-style: italic; font-size: 5px; font-family: 'Liberation Sans', 'DejaVu Sans'; text-anchor: start; fill: #555555" x="24" y="172.2" transform="rotate(-0 24 172.2)">LA County parcels with DINS. Accessed 17 Dec 2026.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfb67c4db4f">
+   <rect x="28.06" y="24.6" width="231" height="121.27"/>
+  </clipPath>
+ </defs>
+</svg>

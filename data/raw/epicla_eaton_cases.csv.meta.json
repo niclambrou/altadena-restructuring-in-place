@@ -1,0 +1,6 @@
+{
+  "source": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/EPICLA_Eaton_Palisades/FeatureServer/0",
+  "where": "DISASTER_TYPE LIKE 'Eaton%'",
+  "n": 7137,
+  "accessed_utc": "2026-12-17T17:28:48+00:00"
+}

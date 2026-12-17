@@ -1,0 +1,6 @@
+{
+  "source": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/EPIC-LA_Case_History_view/FeatureServer/0",
+  "where": "MAIN_AIN IN (the 10369 AINs of parcels_altadena.csv)",
+  "n": 77535,
+  "accessed_utc": "2026-12-17T17:43:35+00:00"
+}

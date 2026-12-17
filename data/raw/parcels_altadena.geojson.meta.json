@@ -1,0 +1,6 @@
+{
+  "source": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Parcels_Altadena_DebrisRemoval/FeatureServer/10",
+  "where": "1=1",
+  "n": 10369,
+  "accessed_utc": "2026-12-17T17:28:42+00:00"
+}
