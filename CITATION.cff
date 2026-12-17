@@ -7,6 +7,7 @@ authors:
     affiliation: "Department of Urban and Regional Planning, California State Polytechnic University, Pomona"
 version: "1.0.0"
 date-released: "2026-12-17"
+doi: 10.5281/zenodo.25342335
 license: MIT
 repository-code: "https://github.com/niclambrou/altadena-restructuring-in-place"
 keywords:
