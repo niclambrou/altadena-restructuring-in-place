@@ -92,4 +92,4 @@ The code is released under the MIT License. The county and CAL FIRE records are 
 
 ## Citation
 
-Lambrou, N. Data and code for "Restructuring in place after disaster". Zenodo (2026). DOI to be assigned on release.
+Lambrou, N. Data and code for "Restructuring in place after disaster". Zenodo (2026). https://doi.org/10.5281/zenodo.25342335 (all versions; this release: https://doi.org/10.5281/zenodo.25342336).
